@@ -1,0 +1,40 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+pm-musk-history
+
+# Go build/test caches
+*.test
+*.out
+coverage.txt
+*.prof
+
+# Go module vendor (keep if you use it)
+vendor/
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Env files / secrets
+.env
+.env.*
+
+# Docker
+*.log
+
+# Runtime data (appendlog/meta output)
+data/
+
+# Railway/other platform files (if any)
+*.pid
+
