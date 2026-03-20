@@ -29,7 +29,6 @@ WORKDIR /app
 COPY --from=builder /app/pm-musk-history /app/pm-musk-history
 
 RUN mkdir -p "${DATA_DIR}/meta" "${DATA_DIR}/appendlog"
-VOLUME ["/data"]
 
 EXPOSE 8080
 
